@@ -1,0 +1,38 @@
+{
+  "aulas": [
+    { "id": "A101", "capacidad": 35 },
+    { "id": "A102", "capacidad": 40 }
+  ],
+  "clases": [
+    {
+      "id": "CL1",
+      "curso": "Lenguajes de Programacion",
+      "docente": "Ing. Perez",
+      "aula": "A101",
+      "dia": "Lunes",
+      "inicio": 8,
+      "fin": 10,
+      "matriculados": 35
+    },
+    {
+      "id": "CL2",
+      "curso": "Redes y Comunicaciones",
+      "docente": "Ing. Perez",
+      "aula": "A102",
+      "dia": "Lunes",
+      "inicio": 9,
+      "fin": 11,
+      "matriculados": 28
+    },
+    {
+      "id": "CL3",
+      "curso": "Base de Datos",
+      "docente": "Ing. Ruiz",
+      "aula": "A101",
+      "dia": "Lunes",
+      "inicio": 8,
+      "fin": 10,
+      "matriculados": 36
+    }
+  ]
+}
